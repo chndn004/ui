@@ -3,7 +3,7 @@
   "changelog": ["@changesets/changelog-github", { "repo": "chndn004/ui" }],
   "commit": false,
   "fixed": [],
-  "linked": [["@chndn004/ui", "@chndn004/tokens"]],
+  "linked": [["@chandan-labs/ui", "@chandan-labs/tokens"]],
   "access": "public",
   "baseBranch": "main",
   "updateInternalDependencies": "patch",

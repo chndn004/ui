@@ -11,7 +11,7 @@ are generated hashes, consumers can't override them from their own CSS.
 
 ## Decision
 
-Tokens are split into two layers in `@chndn004/tokens`:
+Tokens are split into two layers in `@chandan-labs/tokens`:
 
 1. **Primitives:** raw values with no meaning (`palette.brand[600]`, `space[4]`).
 2. **Semantic tokens:** intent (`color.accent.solid`, `color.fg.muted`). Light and dark themes are

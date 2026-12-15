@@ -18,7 +18,7 @@ inherits it. The options considered:
 ## Decision
 
 Use vanilla-extract. Styles are authored in TypeScript (`*.css.ts`), compiled to a static
-stylesheet at build time, and shipped as `@chndn004/ui/styles.css`.
+stylesheet at build time, and shipped as `@chandan-labs/ui/styles.css`.
 
 Variants use `@vanilla-extract/recipes`. Tones (accent, danger) set component-scoped CSS variables
 that variants read, so adding a tone is one entry rather than a new style for every

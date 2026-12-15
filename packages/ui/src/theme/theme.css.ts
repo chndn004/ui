@@ -17,7 +17,7 @@ import {
   shadow,
   space,
   zIndex,
-} from '@chndn004/tokens';
+} from '@chandan-labs/tokens';
 
 const tokens = {
   color: lightColors,

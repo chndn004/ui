@@ -1,4 +1,6 @@
-# @chndn004/tokens
+# @chandan-labs/tokens
+
+> Previously published as `@chndn004/tokens`.
 
 ## 0.1.0
 

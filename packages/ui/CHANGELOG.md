@@ -1,4 +1,6 @@
-# @chndn004/ui
+# @chandan-labs/ui
+
+> Previously published as `@chndn004/ui`.
 
 ## 0.1.0
 
@@ -9,4 +11,4 @@
 ### Patch Changes
 
 - Updated dependencies [[`cdf3a6d`](https://github.com/chndn004/ui/commit/cdf3a6d14bbebc2306d8d8fb39a2561edfcca6ab)]:
-  - @chndn004/tokens@0.1.0
+  - @chandan-labs/tokens@0.1.0

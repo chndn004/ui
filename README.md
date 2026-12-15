@@ -1,11 +1,11 @@
-<h1 align="center">@chndn004/ui</h1>
+<h1 align="center">@chandan-labs/ui</h1>
 
 <p align="center">
   An accessible, token-driven React component library with zero-runtime styling.
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/@chndn004/ui"><img src="https://img.shields.io/npm/v/@chndn004/ui.svg?logo=npm" alt="npm version"/></a>
+  <a href="https://www.npmjs.com/package/@chandan-labs/ui"><img src="https://img.shields.io/npm/v/@chandan-labs/ui.svg?logo=npm" alt="npm version"/></a>
   <a href="https://github.com/chndn004/ui/actions/workflows/ci.yml"><img src="https://github.com/chndn004/ui/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"/></a>
   <a href="https://chndn004.github.io/ui"><img src="https://img.shields.io/badge/docs-storybook-ff4785?logo=storybook&logoColor=white" alt="Storybook"/></a>
@@ -32,12 +32,12 @@
 ## Quick start
 
 ```bash
-npm install @chndn004/ui
+npm install @chandan-labs/ui
 ```
 
 ```tsx
-import '@chndn004/ui/styles.css';
-import { Button, TextField } from '@chndn004/ui';
+import '@chandan-labs/ui/styles.css';
+import { Button, TextField } from '@chandan-labs/ui';
 
 export function SignUp() {
   return (
@@ -64,20 +64,20 @@ on any ancestor element. To rebrand, override the tokens:
 
 ## Packages
 
-| Package                                 | Description                                               |
-| --------------------------------------- | --------------------------------------------------------- |
-| [`@chndn004/ui`](./packages/ui)         | React components and the compiled stylesheet              |
-| [`@chndn004/tokens`](./packages/tokens) | Design tokens as TypeScript: color, spacing, type, motion |
-| [`docs`](./apps/docs)                   | Storybook documentation site (not published)              |
+| Package                                     | Description                                               |
+| ------------------------------------------- | --------------------------------------------------------- |
+| [`@chandan-labs/ui`](./packages/ui)         | React components and the compiled stylesheet              |
+| [`@chandan-labs/tokens`](./packages/tokens) | Design tokens as TypeScript: color, spacing, type, motion |
+| [`docs`](./apps/docs)                       | Storybook documentation site (not published)              |
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-  subgraph tokens["@chndn004/tokens"]
+  subgraph tokens["@chandan-labs/tokens"]
     P[Primitives<br/>palette, space, radii] --> S[Semantic tokens<br/>light / dark]
   end
-  subgraph ui["@chndn004/ui"]
+  subgraph ui["@chandan-labs/ui"]
     S --> T[Theme contract<br/>--ui-* CSS variables]
     T --> R[Component recipes<br/>*.css.ts]
     R --> C[React components]

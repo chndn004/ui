@@ -47,7 +47,7 @@ importers:
 
   apps/docs:
     devDependencies:
-      '@chndn004/ui':
+      '@chandan-labs/ui':
         specifier: workspace:*
         version: link:../../packages/ui
       '@storybook/addon-a11y':
@@ -88,7 +88,7 @@ importers:
 
   packages/ui:
     dependencies:
-      '@chndn004/tokens':
+      '@chandan-labs/tokens':
         specifier: workspace:^
         version: link:../tokens
       '@radix-ui/react-dialog':

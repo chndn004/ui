@@ -1,14 +1,14 @@
-# @chndn004/ui
+# @chandan-labs/ui
 
 An accessible, token-driven React component library with zero-runtime styling.
 
 ```bash
-npm install @chndn004/ui
+npm install @chandan-labs/ui
 ```
 
 ```tsx
-import '@chndn004/ui/styles.css';
-import { Button } from '@chndn004/ui';
+import '@chandan-labs/ui/styles.css';
+import { Button } from '@chandan-labs/ui';
 
 <Button variant="outline" tone="danger">
   Delete
