@@ -1,0 +1,5 @@
+body {
+  background: var(--ui-color-bg-canvas);
+  color: var(--ui-color-fg-default);
+  font-family: var(--ui-fontFamily-sans);
+}

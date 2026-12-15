@@ -1,0 +1,54 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Introduction" />
+
+# @chndn004/ui
+
+An accessible, token-driven React component library with zero-runtime styling.
+
+## Install
+
+```bash
+npm install @chndn004/ui
+```
+
+```tsx
+import '@chndn004/ui/styles.css';
+import { Button } from '@chndn004/ui';
+
+export function App() {
+  return <Button>Get started</Button>;
+}
+```
+
+## Principles
+
+- **Accessible by default.** Every component is tested with axe and keyboard interactions. Complex
+  widgets build on Radix primitives for focus management.
+- **Tokens first.** Components only use semantic tokens (`color.accent.solid`), never raw values,
+  so a theme is a set of token values and nothing else.
+- **Zero runtime CSS.** Styles compile to a static stylesheet with vanilla-extract. No style
+  injection and no runtime cost to render styles.
+- **Override from plain CSS.** Tokens are exposed as stable CSS variables such as
+  `--ui-color-accent-solid`.
+
+## Theming
+
+Light and dark themes are built in. The library follows the OS preference by default. To force a
+theme, set `data-theme` on any ancestor:
+
+```html
+<html data-theme="dark"></html>
+```
+
+To rebrand, override the variables:
+
+```css
+:root {
+  --ui-color-accent-solid: #0d9488;
+  --ui-color-accent-solidHover: #0f766e;
+  --ui-radii-md: 0.75rem;
+}
+```
+
+Use the theme toggle in the toolbar above to switch themes in these docs.
