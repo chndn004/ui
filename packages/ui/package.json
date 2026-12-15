@@ -1,6 +1,6 @@
 {
   "name": "@chndn004/ui",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Accessible, token-driven React component library with zero-runtime styling.",
   "license": "MIT",
   "type": "module",
