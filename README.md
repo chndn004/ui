@@ -127,7 +127,8 @@ pnpm lint && pnpm typecheck
 
 1. Add a changeset to your PR: `pnpm changeset`.
 2. When the PR merges, CI opens a **Version Packages** PR with version bumps and changelogs.
-3. Merging that PR publishes to npm.
+3. Merging that PR publishes to npm using [trusted publishing](https://docs.npmjs.com/trusted-publishers)
+   (OIDC). No npm token is stored in the repo.
 
 ## License
 
